@@ -19,7 +19,7 @@ export function OpportunitiesSection() {
               organising expensive photoshoots, or building an entire content
               page around AI-generated characters and cinematic stories without
               having to appear on camera every time. You don&apos;t have to
-              pursue all of them — you only need to discover what becomes
+              pursue all of them. You only need to discover what becomes
               possible.{" "}
               <em>
                 The opportunities are there to explore; what you do with the
@@ -46,7 +46,7 @@ export function OpportunitiesSection() {
         <Reveal>
           <CtaButton
             label="I Want To Be Part Of It"
-            caption="Learning the skills creates possibilities — your results depend on practice and application."
+            caption="Learning the skills creates possibilities. Your results depend on practice and application."
             variant="dark"
           />
         </Reveal>

@@ -22,7 +22,7 @@ export function BonusesSection() {
                 putting them to work? How do you turn what you can create into
                 something people are willing to pay for?
               </em>{" "}
-              We are serious about making this first batch count — you won&apos;t
+              We are serious about making this first batch count, so you won&apos;t
               pay an extra naira for any of these 4 bonuses.
             </p>
           </div>
@@ -50,7 +50,7 @@ export function BonusesSection() {
             style={{ maxWidth: 700, marginInline: "auto", marginTop: 32 }}
           >
             That is 4 additional resources on top of{" "}
-            <strong>The Artificial Intelligence Revolution Experience</strong> —
+            <strong>The Artificial Intelligence Revolution Experience</strong>,
             giving you practical tools to learn, create and explore real
             opportunities without paying a single extra naira.
           </p>

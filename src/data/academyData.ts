@@ -134,7 +134,7 @@ export const BONUSES: BonusItem[] = [
     badge: "Bonus 4 • Module 13",
     title: "Affiliate Marketing Training",
     description: [
-      "Discover how affiliate marketing works, how to find products to promote, and how to earn commissions when people purchase through your affiliate links — and connect it with your AI content creation skills.",
+      "Discover how affiliate marketing works, how to find products to promote, and how to earn commissions when people purchase through your affiliate links, and connect it with your AI content creation skills.",
     ],
   },
 ];
@@ -183,7 +183,7 @@ export const TUTOR_PROFILE = {
   roles: ["AI Content Creator", "Digital Marketer", "Business Coach"],
   brands: ["Sofi Beauty Salon", "Raynum", "Apex Luxury Cars"],
   bioParagraphs: [
-    "Behind The AI Mastery Experience is Dakoru Briggs, popularly known as DKB — an AI Content Creator, Digital Marketer and Business Coach passionate about the possibilities of artificial intelligence in modern content creation.",
+    "Behind The AI Mastery Experience is Dakoru Briggs, popularly known as DKB, an AI Content Creator, Digital Marketer and Business Coach passionate about the possibilities of artificial intelligence in modern content creation.",
     "Her work spans realistic AI images, cinematic videos, UGC advertisements, digital visuals and AI-powered fashion content, with experience working with businesses and brands including Sofi Beauty Salon, Raynum and Apex Luxury Cars.",
     "From beauty and lifestyle to luxury automotive content, DKB explores how AI-powered creativity can help brands develop compelling visual content and present their products and services in new ways.",
     "But beyond creating impressive visuals, she's passionate about making these creative possibilities accessible to everyday people. That's why she created DKB AI Academy and The AI Mastery Experience: to break down the processes, tools and techniques behind AI content creation into practical, beginner-friendly, pre-recorded lessons you can follow at your own pace using your smartphone.",
@@ -308,7 +308,7 @@ export const FAQS: FaqItem[] = [
     paragraphs: [
       "No. Your enrolment is a one-time payment.",
       "Once you pay, you'll receive lifetime access to the programme's training materials, along with the included bonuses and additional resources. You won't have to make monthly payments to keep accessing the lessons.",
-      "Please note that lifetime access refers to the programme materials themselves, not unlimited third-party AI subscriptions — any separate charges imposed by third-party AI platforms or tools are independent of your enrolment.",
+      "Please note that lifetime access refers to the programme materials themselves, not unlimited third-party AI subscriptions. Any separate charges imposed by third-party AI platforms or tools are independent of your enrolment.",
     ],
   },
   {

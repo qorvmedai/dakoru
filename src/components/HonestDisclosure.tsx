@@ -10,7 +10,7 @@ export function HonestDisclosure() {
           <div className="disclosure-card">
             <span className="eyebrow eyebrow--light">
               <ShieldCheck size={14} aria-hidden="true" />
-              Before You Proceed — Read Our
+              Before You Proceed, Read Our
             </span>
 
             <h2 className="section-title">Honest Launch Disclosure</h2>
@@ -30,7 +30,7 @@ export function HonestDisclosure() {
               </p>
               <p>
                 We would rather be upfront with you and not hide our starting
-                point — after all, everything has a first time. At this point, we
+                point. After all, everything has a first time. At this point, we
                 don&apos;t have student testimonials yet, we don&apos;t even have
                 students yet, and we won&apos;t pretend otherwise. We won&apos;t
                 fake testimonials, borrow them like most academies, or
@@ -40,7 +40,7 @@ export function HonestDisclosure() {
               <p>
                 However, we have put our very best into bringing together
                 practical AI lessons, techniques and resources you won&apos;t
-                easily find packaged together elsewhere in most beginner courses —
+                easily find packaged together elsewhere in most beginner courses,
                 from creating your own AI twin, realistic AI characters and
                 cinematic videos to producing AI movies, cartoons, UGC videos,
                 fashion content, AI podcasts, professional flyers and even
@@ -61,7 +61,7 @@ export function HonestDisclosure() {
 
               <div className="disclosure-highlight">
                 We are making this first-batch opportunity available for just
-                ₦9,999 instead of ₦59,000 — the regular cost of this programme.
+                ₦9,999 instead of ₦59,000, the regular cost of this programme.
               </div>
             </div>
 

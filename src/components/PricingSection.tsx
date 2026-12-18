@@ -63,7 +63,7 @@ export function PricingSection() {
             </ul>
 
             <CtaButton
-              label="I Want To Be Part Of It — ₦9,999"
+              label="I Want To Be Part Of It (₦9,999)"
               caption="Introductory first-batch price • May change after the founding batch"
             />
           </div>
