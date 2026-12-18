@@ -1,30 +1,24 @@
-import { Navbar } from "./components/Navbar";
-import { HeroSection } from "./components/HeroSection";
-import { HonestDisclosure } from "./components/HonestDisclosure";
-import { CurriculumSection } from "./components/CurriculumSection";
-import { BonusesSection } from "./components/BonusesSection";
-import { OpportunitiesSection } from "./components/OpportunitiesSection";
-import { TutorSection } from "./components/TutorSection";
-import { PricingSection } from "./components/PricingSection";
-import { FaqSection } from "./components/FaqSection";
-import { FinalCtaSection } from "./components/FinalCtaSection";
+import { Navbar } from './components/Navbar';
+import { HeroSection } from './components/HeroSection';
+import { MotionLandscapeSection } from './components/MotionLandscapeSection';
+import { CurriculumSection } from './components/CurriculumSection';
+import { OfferSection } from './components/OfferSection';
+import { PricingAndEnrolSection } from './components/PricingAndEnrolSection';
+import { Footer } from './components/Footer';
 
 export function App() {
   return (
-    <>
+    <div className="min-h-screen bg-[#07050F] text-[#F5F3FF]">
       <Navbar />
       <main>
         <HeroSection />
-        <HonestDisclosure />
+        <MotionLandscapeSection />
         <CurriculumSection />
-        <BonusesSection />
-        <OpportunitiesSection />
-        <TutorSection />
-        <PricingSection />
-        <FaqSection />
-        <FinalCtaSection />
+        <OfferSection />
+        <PricingAndEnrolSection />
       </main>
-    </>
+      <Footer />
+    </div>
   );
 }
 
